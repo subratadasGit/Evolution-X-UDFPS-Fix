@@ -12,10 +12,26 @@ Some Evolution X builds don't include these apps. On those builds, the **UDFPS a
 and **UDFPS icon** options in Settings do nothing and you only see the default ripple and icon.
 Installing these two APKs brings the feature back. **No root needed.**
 
+## Screenshots
+
+<table>
+  <tr>
+    <th align="center">UDFPS animation picker</th>
+    <th align="center">UDFPS icon picker</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/udfps-animation-picker.png" alt="UDFPS animation picker in Evolver settings" width="300"></td>
+    <td align="center"><img src="screenshots/udfps-icon-picker.png" alt="UDFPS icon picker in Evolver settings" width="300"></td>
+  </tr>
+</table>
+
+<sub>Settings → Evolver → Themes, on a OnePlus 7 Pro running Evolution X 16.</sub>
+
 ---
 
 ## Contents
 
+- [Screenshots](#screenshots)
 - [Compatibility](#compatibility)
 - [Install](#install)
 - [Animation styles](#animation-styles)
