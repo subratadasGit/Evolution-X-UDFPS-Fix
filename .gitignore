@@ -1,0 +1,19 @@
+# Build output
+out/
+*.apk
+*.idsig
+*.zip
+
+# Signing keys and passwords - never commit these
+keys/
+*.jks
+*.keystore
+*.p12
+*password*
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
